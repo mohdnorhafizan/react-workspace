@@ -1,0 +1,16 @@
+body {
+  padding-top: 70px;
+}
+
+section {
+  padding: 10px 0;
+}
+
+.section-separator {
+  border-top: 2px solid #eee;
+  margin: 40px 0;
+}
+
+.section-alt {
+  background-color: #f9f9f9;
+}
